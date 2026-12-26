@@ -1,0 +1,42 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables (never commit real secrets)
+.env
+.env.local
+.env.*.local
+
+# Frontend dependencies & build artifacts
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Local databases & uploaded files
+data/
+chroma_data/
+uploads/
+*.db
+*.sqlite3
+
+# Logs & caches
+*.log
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Bundled project archives containing local .env / database files
+academic_ai_copilot_complete_project.zip
+
